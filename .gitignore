@@ -1,0 +1,54 @@
+# --- Secrets (never commit) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- Frontend ---
+node_modules/
+dist/
+.vite/
+*.local
+
+# --- Backend ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.db
+*.sqlite3
+
+# --- Editor / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+
+
+
+
+
+
+
+# # Env files (never commit secrets)
+# .env
+# .env.*
+# !.env.example
+
+# # Frontend
+# node_modules/
+# dist/
+
+# # Backend
+# __pycache__/
+# *.pyc
+# .venv/
+# venv/
+
+# # OS / editor
+# .DS_Store
+# Thumbs.db
+# .vscode/
